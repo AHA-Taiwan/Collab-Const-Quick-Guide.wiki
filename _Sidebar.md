@@ -1,21 +1,21 @@
-Get Started
+**Get Started**
 * Quick Guide
 * 開源架構圖
 * 標準版本1.0
 * Download-範本練習
 
-Deployment
+**Deployment**
 * SourceTree
 * PDF
 * CAD
 
-Design-Build developments
+**Design-Build developments**
 * 設計發展原則
 * 建造施工手冊
 * 樹枝化學習加工生產線
 * 勞工安全與保險
 
-Explore resources
+**Explore resources**
 * 找人力
 * 找經費
 * 找工具
@@ -23,11 +23,11 @@ Explore resources
 * 找建造諮詢
 * 找設計諮詢
 
-Completed Projects
+**Completed Projects**
 * 2017
 * 2018
 
-General
+**General**
 * FAQ>>土地、法規、安全問題
 * Roadmap
 
