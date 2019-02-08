@@ -30,4 +30,6 @@
 **General**
 * FAQ>>土地、法規、安全問題
 * Roadmap
+* [義築案例資料](https://goo.gl/MWj5tw)
+* [其他參考案例](http://t.cn/EtkWy88)
 
