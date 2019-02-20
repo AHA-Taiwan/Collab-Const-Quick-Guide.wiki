@@ -5,8 +5,8 @@
 * [Download-範本練習](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
 
 **Deployment**
-* [SourceTree](https://www.sourcetreeapp.com/download-archives)
 * [Google Accounts](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
+* [SourceTree](https://www.sourcetreeapp.com/download-archives)
 * [CAD](https://www.autodesk.com/products/autocad/overview)
 
 **Design-Build developments**
