@@ -1,7 +1,7 @@
 **Get Started**
 * [Quick Guide](https://reurl.cc/rLMZk)
 * [開源架構圖](https://reurl.cc/Y8y8D)
-* 標準版本1.0
+* [標準版本 步驟圖](https://reurl.cc/Y8y8D)
 * [Download-範本練習](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
 
 **Deployment**
