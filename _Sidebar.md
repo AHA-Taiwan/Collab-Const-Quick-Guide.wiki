@@ -1,13 +1,13 @@
 **Get Started**
-* Quick Guide
-* 開源架構圖
+* [Quick Guide](https://reurl.cc/rLMZk)
+* [開源架構圖](https://reurl.cc/klDqr)
 * 標準版本1.0
-* Download-範本練習
+* [Download-範本練習](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
 
 **Deployment**
-* SourceTree
-* PDF
-* CAD
+* [SourceTree](https://www.sourcetreeapp.com/download-archives)
+* [Google Accounts](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
+* [CAD](https://www.autodesk.com/products/autocad/overview)
 
 **Design-Build developments**
 * [設計發展原則](https://reurl.cc/qkxMp)
