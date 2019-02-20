@@ -10,10 +10,10 @@
 * CAD
 
 **Design-Build developments**
-* 設計發展原則
-* 建造施工手冊
-* 樹枝化學習加工生產線
-* 勞工安全與保險
+* [設計發展原則](https://reurl.cc/qkxMp)
+* [建造施工手冊](https://reurl.cc/Rvxdn)
+* [樹枝化學習加工生產線](https://reurl.cc/7R5Xk)
+* [勞工安全與保險](https://reurl.cc/6Nrgk)
 
 **Explore resources**
 * 找人力
@@ -28,8 +28,8 @@
 * 2018
 
 **General**
-* FAQ>>土地、法規、安全問題
-* Roadmap
+* [FAQ](https://reurl.cc/ykpz8)
 * [義築案例資料](https://goo.gl/MWj5tw)
 * [其他參考案例](http://t.cn/EtkWy88)
+* Roadmap
 
