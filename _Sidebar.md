@@ -16,15 +16,15 @@
 * [勞工安全與保險](https://reurl.cc/6Nrgk)
 
 **Explore resources**
-* 找人力
-* 找經費
-* 找工具
-* 找材料
-* 找建造諮詢
-* 找設計諮詢
+* [找人力](https://goo.gl/UtURSX)
+* [找經費](https://goo.gl/MEPqgF)
+* [找工具](https://goo.gl/CpFDqV)
+* [找材料](https://reurl.cc/RvxjZ)
+* [找建造諮詢](https://goo.gl/forms/haxiFcbOoTlK8g7i1)
+* [找設計諮詢](https://goo.gl/forms/lB2UiIOwkzYv2Qln1)
 
 **Completed Projects**
-* 2017
+* [2017](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
 * 2018
 
 **General**
