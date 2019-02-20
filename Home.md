@@ -15,3 +15,5 @@
 
 1. 申請一個Google帳號
 2. 申請一個Github帳號
+3. SourceTree
+4. CAD
