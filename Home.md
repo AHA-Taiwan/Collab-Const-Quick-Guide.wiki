@@ -17,3 +17,5 @@
 2. 申請一個Github帳號
 3. SourceTree
 4. CAD
+
+![](https://drive.google.com/uc?export=view&id=1JjaHWqGiPfdSxu6Auod5PztXvZElTBUp)
