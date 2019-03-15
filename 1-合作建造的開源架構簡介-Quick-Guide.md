@@ -9,7 +9,7 @@
 * 【工具】你可以透過你找到的專業者，來確認所需的建造工具。
 
 2. 驅動合作建造的基本架構圖
-![](https://drive.google.com/uc?export=view&id=1UnCPeCey5xZWZBDZMPv5b9yzXJaxbM4F)
+![](https://drive.google.com/uc?export=view&id=1t2_lj1Kd-IQKoLuJgDqQF20fpSPBpjpr)
 
 **從我們的範本【樹木瞭望台】開始，小試身手、練習木工**
 1. [下載範本-2017大樹瞭望台](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
