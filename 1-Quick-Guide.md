@@ -9,7 +9,7 @@
 * 【工具】你可以透過你找到的專業者，來確認所需的建造工具。
 
 2. 驅動合作建造的基本架構
-![](https://drive.google.com/uc?export=view&id=1t2_lj1Kd-IQKoLuJgDqQF20fpSPBpjpr)
+![](https://drive.google.com/uc?export=view&id=1BNjMgtAGH3tXAx0R0tFNBqlEmQugqowU)
 
 ### **資料結構**
 1. 設計圖：基本圖面、3D模擬圖等（CAD）
