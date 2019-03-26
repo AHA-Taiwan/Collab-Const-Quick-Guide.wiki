@@ -11,7 +11,7 @@
 
 **Design-Build developments**
 * [設計發展原則](https://reurl.cc/2jlpr)
-* [建造施工手冊](https://reurl.cc/LNR63)
+* [建造施工手冊](https://reurl.cc/93bdd)
 * [樹枝化學習加工生產線](https://reurl.cc/MjMrp)
 * [勞工安全與保險](https://reurl.cc/XRavg)
 
