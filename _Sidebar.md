@@ -1,8 +1,8 @@
 **Get Started**
 * [Quick Guide](https://reurl.cc/7dbW9)
 * [基本架構](https://reurl.cc/KlOve)
-* [標準版本](https://reurl.cc/WN8V7)
-* [案例範本](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
+* [標準版本](https://reurl.cc/lyaAv)
+* [案例範本](https://reurl.cc/6dbxk)
 
 **Deployment**
 * [Google Accounts](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
