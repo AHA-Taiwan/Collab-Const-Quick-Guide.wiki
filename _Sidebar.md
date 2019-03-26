@@ -10,10 +10,10 @@
 * [CAD](https://www.autodesk.com/products/autocad/overview)
 
 **Design-Build developments**
-* [設計發展原則](https://reurl.cc/qkxMp)
+* [設計發展原則](https://reurl.cc/2jlpr)
 * [建造施工手冊](https://reurl.cc/LNR63)
-* [樹枝化學習加工生產線](https://reurl.cc/7R5Xk)
-* [勞工安全與保險](https://reurl.cc/6Nrgk)
+* [樹枝化學習加工生產線](https://reurl.cc/MjMrp)
+* [勞工安全與保險](https://reurl.cc/XRavg)
 
 **Explore resources**
 * [找人力](https://goo.gl/UtURSX)
