@@ -25,9 +25,9 @@
 * [需設計諮詢](https://goo.gl/forms/lB2UiIOwkzYv2Qln1)
 
 **Completed Projects**
-* [竹系]()
-* [木系]()
-* [磚系]()
+* [竹系](https://reurl.cc/Or6A9)
+* [木系](https://reurl.cc/93WpX)
+* [磚系](https://reurl.cc/Or64A)
 
 **General**
 * [FAQ](https://reurl.cc/ykpz8)
