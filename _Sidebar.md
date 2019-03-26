@@ -2,6 +2,7 @@
 * [Quick Guide](https://reurl.cc/7dbW9)
 * [基本架構](https://reurl.cc/KlOve)
 * [標準版本](https://reurl.cc/lyaAv)
+* [案例範本](https://reurl.cc/6dbxk)
 
 **Deployment**
 * [Google Accounts](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
@@ -24,7 +25,9 @@
 * [需設計諮詢](https://goo.gl/forms/lB2UiIOwkzYv2Qln1)
 
 **Completed Projects**
-* [案例範本群](https://reurl.cc/6dbxk)
+* [竹系]()
+* [木系]()
+* [磚系]()
 
 **General**
 * [FAQ](https://reurl.cc/ykpz8)
