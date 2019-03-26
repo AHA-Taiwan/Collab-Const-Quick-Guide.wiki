@@ -30,7 +30,7 @@
 * [磚系](https://reurl.cc/Or64A)
 
 **General**
-* [FAQ](https://reurl.cc/ykpz8)
+* [FAQ](https://reurl.cc/34k3L)
 * [義築案例資料](https://goo.gl/MWj5tw)
 * [其他參考案例](http://t.cn/EtkWy88)
 * Roadmap
