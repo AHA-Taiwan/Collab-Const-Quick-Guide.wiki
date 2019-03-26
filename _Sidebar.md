@@ -16,12 +16,13 @@
 * [勞工安全與保險](https://reurl.cc/XRavg)
 
 **Explore resources**
-* [找人力](https://goo.gl/UtURSX)
-* [找經費](https://goo.gl/MEPqgF)
-* [找工具](https://goo.gl/CpFDqV)
-* [找材料](https://reurl.cc/RvxjZ)
-* [找建造諮詢](https://goo.gl/forms/haxiFcbOoTlK8g7i1)
-* [找設計諮詢](https://goo.gl/forms/lB2UiIOwkzYv2Qln1)
+* [找尋資源](https://reurl.cc/E6m7K)
+* [需要人力](https://goo.gl/UtURSX)
+* [需要經費](https://goo.gl/MEPqgF)
+* [需要工具](https://goo.gl/CpFDqV)
+* [需要材料](https://reurl.cc/RvxjZ)
+* [需建造諮詢](https://goo.gl/forms/haxiFcbOoTlK8g7i1)
+* [需設計諮詢](https://goo.gl/forms/lB2UiIOwkzYv2Qln1)
 
 **Completed Projects**
 * [2017](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)
