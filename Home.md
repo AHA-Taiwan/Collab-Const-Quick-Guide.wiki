@@ -11,12 +11,13 @@
 * 直接應用專案 -Clone ：手冊資料「讀取」，包含
 * 優化開發專案 -Branch：共同參與「增修」，加入
 
-**使用本系統，所需要的電腦軟硬體**
+**參與優化-開發專案-需以下資源**
 
 1. 申請一個 [Google 帳號](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
 2. 申請一個 [Github 帳號](https://github.com/)
 3. 版本控制軟體 [SourceTree](https://www.sourcetreeapp.com/download-archives)
 4. Git 軟體 [SourceTree](https://git-scm.com/downloads)
 5. 繪圖軟體 [CAD](https://www.autodesk.com/products/autocad/overview)
+想搭一個我們已完成的案例，請直接下載案例即可取得。
 
 ![](https://drive.google.com/uc?export=view&id=1JjaHWqGiPfdSxu6Auod5PztXvZElTBUp)
