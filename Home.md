@@ -16,7 +16,7 @@
 1. 申請一個 [Google 帳號](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
 2. 申請一個 [Github 帳號](https://github.com/)
 3. 版本控制軟體 [SourceTree](https://www.sourcetreeapp.com/download-archives)
-4. Git軟體 [SourceTree](https://git-scm.com/downloads)
+4. Git 軟體 [SourceTree](https://git-scm.com/downloads)
 5. 繪圖軟體 [CAD](https://www.autodesk.com/products/autocad/overview)
 
 ![](https://drive.google.com/uc?export=view&id=1JjaHWqGiPfdSxu6Auod5PztXvZElTBUp)
